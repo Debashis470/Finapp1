@@ -1,1 +1,3 @@
-web: gunicorn finance_app.wsgi:application
+web: gunicorn finapp.wsgi:application
+
+
